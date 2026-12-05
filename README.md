@@ -17,3 +17,4 @@ Raisync explores how a listener’s EEG changes when a note or drum hit begins.
 - [5. Building Block View](docs/05-building-block-view.md)
 - [6. Runtime View](docs/06-runtime-view.md)
 - [10. Quality Requirements](docs/10-quality-requirements.md)
+- [11. Risks and Technical Debt](docs/11-risks-and-technical-debt.md)
